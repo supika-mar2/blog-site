@@ -1,6 +1,10 @@
 var express = require("express");
 var router = express.Router();
 
+console.log("DATABASE_URL exists:", Boolean(process.env.DATABASE_URL));
+console.log("POSTGRES_PRISMA_URL exists:", Boolean(process.env.POSTGRES_PRISMA_URL));
+console.log("VERCEL_ENV:", process.env.VERCEL_ENV);
+
 const { PrismaClient } = require("@prisma/client");
 const prisma = new PrismaClient();
 
